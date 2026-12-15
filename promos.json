@@ -1587,7 +1587,10 @@
       ],
       "cuando": "Jueves a domingos",
       "claro": "Es descuento directo: pagás la mitad en el momento, no tenés que esperar el reintegro.",
-      "hasta": "2027-02-28"
+      "hasta": "2027-02-28",
+      "fuente": "https://www.beneficiosbancognb.com.py/imagenes/4743_bases-y-condiciones-cinemark-oct.pdf",
+      "fuenteTipo": "bases_y_condiciones",
+      "fuenteEntidad": "Banco GNB"
     },
     {
       "banco": "Banco GNB",
