@@ -3029,7 +3029,12 @@
           "nombre": "La Trinidad",
           "valor": "10%"
         }
-      ]
+      ],
+      "fuente": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/tarjetas/promociones-tc/calendario-de-promociones",
+      "fuenteTipo": "calendario_general",
+      "fuenteEntidad": "Banco Continental",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Referencia general del rubro; consultá el comercio y las condiciones específicas en el banco."
     },
     {
       "banco": "Banco Continental",
@@ -3059,7 +3064,12 @@
           "nombre": "Vicente Scavone",
           "valor": "20% + 10%"
         }
-      ]
+      ],
+      "fuente": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/tarjetas/promociones-tc/calendario-de-promociones",
+      "fuenteTipo": "calendario_general",
+      "fuenteEntidad": "Banco Continental",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Referencia general del rubro; consultá el comercio y las condiciones específicas en el banco."
     },
     {
       "banco": "Banco Continental",
@@ -3451,7 +3461,12 @@
           "valor": "10%"
         }
       ],
-      "tope": "₲ 1.000.000 por semana, entre todos los súper"
+      "tope": "₲ 1.000.000 por semana, entre todos los súper",
+      "fuente": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/tarjetas/promociones-tc/calendario-de-promociones",
+      "fuenteTipo": "calendario_general",
+      "fuenteEntidad": "Banco Continental",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Referencia general del rubro; consultá el comercio y las condiciones específicas en el banco."
     },
     {
       "banco": "Banco Continental",
@@ -3920,7 +3935,12 @@
           "nombre": "Teko Park",
           "valor": "10%"
         }
-      ]
+      ],
+      "fuente": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/tarjetas/promociones-tc/calendario-de-promociones",
+      "fuenteTipo": "calendario_general",
+      "fuenteEntidad": "Banco Continental",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Referencia general del rubro; consultá el comercio y las condiciones específicas en el banco."
     },
     {
       "banco": "Banco Continental",
@@ -3999,7 +4019,12 @@
           "nombre": "Laso",
           "valor": "10%"
         }
-      ]
+      ],
+      "fuente": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/tarjetas/promociones-tc/calendario-de-promociones",
+      "fuenteTipo": "calendario_general",
+      "fuenteEntidad": "Banco Continental",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Referencia general del rubro; consultá el comercio y las condiciones específicas en el banco."
     },
     {
       "banco": "Banco Continental",
@@ -4038,7 +4063,12 @@
       ],
       "cuando": "Sábados",
       "claro": "Vale en cualquier peluquería o spa del país. El porcentaje depende de tu tarjeta.",
-      "hasta": "2027-01-16"
+      "hasta": "2027-01-16",
+      "fuente": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/tarjetas/promociones-tc/calendario-de-promociones",
+      "fuenteTipo": "calendario_general",
+      "fuenteEntidad": "Banco Continental",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Referencia general del rubro; consultá el comercio y las condiciones específicas en el banco."
     },
     {
       "banco": "Banco Continental",
@@ -4075,7 +4105,12 @@
       "cuando": "Sábados y domingos",
       "claro": "Vale en cualquier restaurante del país. El porcentaje depende de tu tarjeta y vuelve en el extracto.",
       "todoElRubro": true,
-      "hasta": "2027-10-25"
+      "hasta": "2027-10-25",
+      "fuente": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/tarjetas/promociones-tc/calendario-de-promociones",
+      "fuenteTipo": "calendario_general",
+      "fuenteEntidad": "Banco Continental",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Referencia general del rubro; consultá el comercio y las condiciones específicas en el banco."
     },
     {
       "banco": "Banco Continental",
@@ -4157,7 +4192,12 @@
       "dias": [],
       "cuando": "Todos los días",
       "claro": "Hasta 12 cuotas sin intereses en contimarket.com. En días especiales, además, 25% de vuelta en el extracto.",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "fuente": "https://ayuda.bancontinental.com.py/help-center-front/topicos-de-ayuda/conti-market/clientes-conti-market/bases-y-condiciones-promociones-contimarket",
+      "fuenteTipo": "bases_generales",
+      "fuenteEntidad": "Banco Continental",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Documento general de promociones Contimarket; no confirma por sí solo el plazo de 12 cuotas."
     },
     {
       "banco": "Banco Continental",
@@ -4497,7 +4537,12 @@
       "cuando": "Lunes a miércoles",
       "claro": "15% en Las Mercedes y Del Sol, 20% en Shopping Mariscal. Con Infinite o AMEX Platinum sumás 5% más, y de miércoles a domingo tenés 20%.",
       "tope": "₲ 700.000 · ₲ 1.000.000 con Personal Bank",
-      "hasta": "2026-12-31"
+      "hasta": "2026-12-31",
+      "fuente": "https://www.itau.com.py/beneficios2/Detalle?b=17051&c=32058",
+      "fuenteTipo": "publicacion_oficial",
+      "fuenteEntidad": "Itaú",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "El porcentaje depende de la sucursal y del segmento de tarjeta."
     },
     {
       "banco": "Itaú",
@@ -4677,7 +4722,12 @@
       ],
       "cuando": "Sábados",
       "claro": "15% (20% con Infinite o AMEX Platinum) en productos seleccionados. No aplica a artículos que ya tienen promo.",
-      "hasta": "2026-12-27"
+      "hasta": "2026-12-26",
+      "fuente": "https://www.itau.com.py/beneficios2/Detalle?b=15776&c=1112",
+      "fuenteTipo": "publicacion_oficial",
+      "fuenteEntidad": "Itaú",
+      "fuenteVerificadaEl": "2026-12-15",
+      "fuenteNota": "Beneficio 15% válido hasta el 26 de diciembre de 2026, según Itaú."
     },
     {
       "banco": "Itaú",
