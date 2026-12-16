@@ -532,7 +532,11 @@
             1
           ],
           "nota": "lunes · 3 cuotas todos los días",
-          "hasta": "2026-12-28"
+          "hasta": "2026-12-28",
+          "fuente": "https://www.beneficiosbancognb.com.py/imagenes/5086_bases-y-condiciones-farmacenter-oct.pdf",
+          "fuenteTipo": "bases_y_condiciones",
+          "fuenteVerificadaEl": "2026-12-15",
+          "fuenteEntidad": "Banco GNB"
         },
         {
           "nombre": "Farmatotal",
